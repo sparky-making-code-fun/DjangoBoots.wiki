@@ -1,5 +1,5 @@
 # what went well?
-* got more ontrack/focussed
+* got more on track/focused
 * good communication (except for cancer)
 * pair programming 
 * still learning loads
